@@ -20,9 +20,7 @@
 https://github.com/CC-NativeLab/weixin-dazi-daily
 ```
 
-**想用图里的头像和名字？** 助手接通后会自我介绍为 `cicilab`。微信里的头像和备注要自己设一次。用手机保存下图，打开 ClawBot 对话，依次点右上角的设置和「…」，选择「头像」和「备注名」。没有这些选项也能照常收报、聊天。
-
-![cicilab 配套头像。黑发女生戴着金色四角星发夹，左侧有一只小机器人。](/../readme-media/cicilab.png)
+**想用图里的头像和名字？** 助手接通后会自我介绍为 `cicilab`。微信里的头像和备注要自己设一次。用手机打开并保存[配套头像](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/readme-media/cicilab.png?raw=true)，打开 ClawBot 对话，依次点右上角的设置和「…」，选择「头像」和「备注名」。没有这些选项也能照常收报、聊天。
 
 ## 每天在微信读 AI 早报
 
