@@ -2,13 +2,13 @@
 
 # 微信搭子 · 让 Codex 把 AI 接进微信
 
-**每天早上，微信里多一份 AI 早报。** 看到「用手机就能试 App」，直接回一句「我下周面试，零基础能做个什么作品？」AI 就在这个对话里回答你。
+**每天中午 12 点，微信里多一份 AI 早报。** 看到「用手机就能试 App」，直接回一句「我下周面试，零基础能做个什么作品？」AI 就在这个对话里回答你。
 
 **云端版在 Cloudflare 免费额度内 0 元。** 不用租服务器，不用买 OpenAI API。每天写早报、做长图、和你聊天，都不扣你的 ChatGPT 或 Codex 额度。
 
 **你把 ZIP 发给 Codex，它负责检查、安装、部署和排错。** 你按提示登录授权、用微信扫码，再问一句「你是谁」验证连接。全程不用敲命令。
 
-**[↓ 下载 weixin-dazi-daily.zip · 约 1.13 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
+**[↓ 下载 weixin-dazi-daily.zip · 约 1.14 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
 
 ![0 元。用自己的 Cloudflare 免费额度收早报、看长图、和 AI 聊天，云端日常运行不扣个人 ChatGPT 或 Codex 额度。](/../readme-media/stack.png)
 
@@ -24,14 +24,14 @@ https://github.com/CC-NativeLab/weixin-dazi-daily
 
 ## 每天在微信读 AI 早报
 
-![通勤场景海报。早上 9 点，微信收早报。先看标题，感兴趣再点开长图。](/../readme-media/poster-morning.png)
+![通勤场景海报。中午 12 点，微信收早报。先看标题，感兴趣再点开长图。](/../readme-media/poster-morning.png)
 
-上班路上先扫一眼标题。哪条和你有关，点开紧跟着的长图，看具体例子和消息来源。
+午休时先扫一眼标题。哪条和你有关，点开紧跟着的长图，看具体例子和消息来源。
 
 ![微信收报界面还原。左侧是实测的六条简讯和同一期图片，右侧是随包长图的开头。](/../readme-media/result-brief.png)
 
-- **什么时候发？** 北京时间每天早上 9 点截稿，整理过去 24 小时首次公开的消息，再发简讯和长图。目标是 6 到 10 条，新闻少就少选，没有合适的就跳过。
-- **错过了怎么办？** 云端版当天还没发过，9 点后在微信里发「早报」就能补领。
+- **什么时候发？** 北京时间每天中午 12 点截稿，整理过去 24 小时首次公开的消息，再发简讯和长图。目标是 6 到 10 条，新闻少就少选，没有合适的就跳过。
+- **错过了怎么办？** 云端版当天还没发过，中午 12 点后在微信里发「早报」就能补领。
 - **怎么接着收？** 看完回一句「收到」或发个表情。微信回复窗口从你最近一次发消息算起，有效期 24 小时。单独续期不会消耗 AI 额度，也不会多回一条。
 
 ## 直接在微信里和 AI 聊
@@ -52,7 +52,7 @@ https://github.com/CC-NativeLab/weixin-dazi-daily
 
 图中微信界面按样刊和程序实测问答还原，完整长图见包内的 `docs/sample.png`。创作者 **cicilab**　·　独立项目，与微信官方无隶属关系。代码采用 MIT 许可，品牌和头像除外。
 
-**[↓ 下载 weixin-dazi-daily.zip · 约 1.13 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
+**[↓ 下载 weixin-dazi-daily.zip · 约 1.14 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
 
-如果它帮你省下了早上刷新闻的时间，欢迎点一颗星 ⭐
+如果它帮你省下了刷新闻的时间，欢迎点一颗星 ⭐
 
