@@ -2,11 +2,11 @@
 
 # 微信搭子 · 让 Codex 把 AI 接进微信
 
-**每天中午 12 点，微信里多一份 AI 早报。** 看到「用手机就能试 App」，直接回一句「我下周面试，零基础能做个什么作品？」AI 就在这个对话里回答你。
+**每天中午 12 点，微信里多一份 AI 早报。** 看到 AI 发来的早报，直接回一句，AI 就在这个对话里回答你。
 
 **云端版在 Cloudflare 免费额度内 0 元。** 不用租服务器，不用买 OpenAI API。每天写早报、做长图、和你聊天，都不扣你的 ChatGPT 或 Codex 额度。
 
-**你把 ZIP 发给 Codex，它负责检查、安装、部署和排错。** 你按提示登录授权、用微信扫码，再问一句「你是谁」验证连接。全程不用敲命令。
+**你把 ZIP 发给 Codex，它负责检查、安装、部署和排错。** 你按提示登录授权，用微信扫码验证连接。全程不用敲命令。
 
 **[↓ 下载 weixin-dazi-daily.zip · 约 1.14 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
 
