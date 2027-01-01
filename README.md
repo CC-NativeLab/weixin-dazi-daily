@@ -10,7 +10,7 @@
 
 **有 ClawBot，推荐云端版。** 在你自己的 Cloudflare 免费额度内，日常运行 0 元。不用租服务器，不用买 OpenAI API。每天写早报、做长图、和你聊天，都不扣你的 ChatGPT 或 Codex 额度。
 
-**[↓ 下载 weixin-dazi-daily.zip · 约 3.16 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
+**[↓ 下载 weixin-dazi-daily.zip · 约 4.25 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
 
 ![0 元。用自己的 Cloudflare 免费额度收早报、看长图、和 AI 聊天，云端日常运行不扣个人 ChatGPT 或 Codex 额度。](/../readme-media/stack.png)
 
@@ -62,9 +62,15 @@ Codex会优先沿用现有连接。确认微信没有 ClawBot 插件，或配对
 
 **装过独立版？** 告诉 Codex「帮我升级微信搭子，保留今天的投递记录」。它会核对旧服务，获准后原地更新定时任务，避免两边重复发报。
 
+## 一条 AI 早报发到微信前，AI 和程序怎样分工？
+
+![微信搭子云端直连版流程图。程序核对 AI 改写的内容，先发简讯再发长图。读者回编号就能查到当期解读和来源。](/../readme-media/architecture.png)
+
+如果 AI 把「100 名受邀用户」写成「1000 名」，程序会对照来源标题和摘要拦下这条简讯，在预算允许时只让 AI 改写一次，复核仍不通过就舍弃这条。想核对全文，在微信里回复新闻编号，有可用链接时就能点开原文。
+
 图中微信界面按样刊和程序实测问答还原，完整长图见包内的 `docs/sample.png`。创作者 **cicilab**　·　独立项目，与微信官方无隶属关系。代码采用 MIT 许可，品牌和头像除外。
 
-**[↓ 下载 weixin-dazi-daily.zip · 约 3.16 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
+**[↓ 下载 weixin-dazi-daily.zip · 约 4.25 MB](https://github.com/CC-NativeLab/weixin-dazi-daily/blob/main/weixin-dazi-daily.zip?raw=true)**
 
 如果它帮你省下了刷新闻的时间，欢迎点一颗星 ⭐
 
